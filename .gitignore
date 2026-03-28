@@ -43,3 +43,18 @@ next-env.d.ts
 
 # User-specific skills (not part of the template)
 .claude/skills/customize/
+
+# Claude session data
+.claude/data/
+.claude/worktrees/
+
+# Playwright MCP tool data
+.playwright-mcp/
+
+# Logs
+logs/
+
+# Intermediate/draft screenshots
+docs/design-references/clone-desktop-1440-full.png
+docs/design-references/clone-desktop-1440-v2.png
+docs/design-references/clone-desktop-1440-v3.png
